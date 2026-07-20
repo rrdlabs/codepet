@@ -1,0 +1,49 @@
+# ESP-IDF build artifacts
+build/
+esp-idf/
+managed_components/
+dependencies.lock
+dependencies.lock.old
+sdkconfig
+sdkconfig.old
+
+# Root-level build artifacts (ESP-IDF scatters these)
+CMakeFiles/
+bootloader-flash_args
+app-flash_args
+bootloader/
+bootloader-flash_args/
+bootloader-prefix/
+compile_commands.json
+config.env
+config/
+flash_app_args
+flash_args
+flash_args.in
+flash_bootloader_args
+flash_project_args
+flasher_args.json
+gdbinit/
+kconfigs.in
+kconfigs_projbuild.in
+ldgen_libraries
+ldgen_libraries.in
+otadata-flash_args
+partition-table-flash_args
+project_description.json
+spiffs_image/
+docs/
+resources/
+
+# Python
+*.pyc
+__pycache__/
+
+# IDE
+.vscode/
+.idea/
+IDE/
+
+# OS
+.DS_Store
+Thumbs.db
